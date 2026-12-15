@@ -1,13 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<document xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" id="D.C. Act 26-445">
+<document xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" id="D.C. Law 26-205" codify:doc="D.C. Code">
+  <num type="law">26-205</num>
   <num type="bill">26-444</num>
   <num type="act">26-445</num>
   <heading type="short">Food Policy Council Procurement Amendment Act of 2026</heading>
   <heading type="long">To amend the Food Policy Council and Director Establishment Act of 2014 to change the timeline for the Food Policy Council annual report from annually to triennially and expand the authority of the Food Policy Council to evaluate food procurement practices for District agencies and contractors that regularly purchase food and beverages.</heading>
   <meta>
     <introduced>2025-10-22</introduced>
-    <effective projected="true">2026-12-15</effective>
+    <effective>2026-12-09</effective>
     <citations>
+      <citation type="law" url="https://lims.dccouncil.gov/downloads/LIMS/60576/Signed_Act/B26-0444-Signed_Act.pdf?Id=248285">D.C. Law 26-205</citation>
       <citation type="act" url="https://lims.dccouncil.gov/downloads/LIMS/60576/Signed_Act/B26-0444-Signed_Act.pdf?Id=248285">D.C. Act 26-445</citation>
       <citation type="register">73 DCR 13696</citation>
     </citations>
@@ -23,18 +25,22 @@
   <section>
     <num>2</num>
     <text>The Food Policy Council and Director Establishment Act of 2014, effective March 10, 2015 (D.C. Law 20-191; D.C. Official Code § 48-311 <em>et seq.</em>), is amended as follows:</text>
-    <para>
+    <para codify:path="§48-311">
       <num>(a)</num>
       <text>Section 2 (D.C. Official Code § 48-311) is amended as follows:</text>
       <para>
         <num>(1)</num>
         <text>Paragraph (1) is redesignated as paragraph (1A).</text>
+        <codify:replace path="(1)|num">
+          <num>(1A)</num>
+        </codify:replace>
       </para>
       <para>
         <num>(2)</num>
         <text>A new paragraph (1) is added to read as follows:</text>
         <include lvl="1">
           <para>
+            <codify:insert before="(1A)" num-value="(1)"/>
             <num>(1)</num>
             <text>"Covered agency" means a District agency or agency contractor that regularly procures food or beverages. The term "covered agency" shall not include a District agency or agency contractor that procures food or beverages solely for vending machines or one-off catering services for events.</text>
           </para>
@@ -42,36 +48,46 @@
         <aftertext>.</aftertext>
       </para>
     </para>
-    <para>
+    <para codify:path="§48-312|(c)">
       <num>(b)</num>
       <text>Section 3(c) (D.C. Official Code § 48-312(c)) is amended to read as follows:</text>
       <include>
         <para>
+          <codify:replace/>
           <num>(c)</num>
           <text>Beginning September 30, 2027, and every 3 years thereafter, the Food Policy Council shall provide a report to the Council on the state of the local food system across the District. The report shall assess District food access, including an identification of low food access areas, and the state of the local food economy, and provide policy recommendations to improve the local food economy and food access, including priorities for local investments.</text>
         </para>
       </include>
       <aftertext>.</aftertext>
     </para>
-    <para>
+    <para codify:path="§48-314">
       <num>(c)</num>
       <text>Section 5 (D.C. Official Code § 48-314) is amended as follows:</text>
-      <para>
+      <para codify:path="(b)">
         <num>(1)</num>
         <text>Subsection (b) is amended as follows:</text>
-        <para>
+        <para codify:path="(5)">
           <num>(A)</num>
           <text>Paragraph (5) is amended by striking the phrase "; and" and inserting a semicolon in its place;</text>
+          <codify:find-replace count="1">
+            <find>; and</find>
+            <replace>;</replace>
+          </codify:find-replace>
         </para>
-        <para>
+        <para codify:path="(6)">
           <num>(B)</num>
           <text>Paragraph (6) is amended by striking the period and inserting the phrase "; and" in its place.</text>
+          <codify:find-replace count="1">
+            <find>.</find>
+            <replace>; and</replace>
+          </codify:find-replace>
         </para>
         <para>
           <num>(C)</num>
           <text>A new paragraph (7) is added to read as follows:</text>
           <include lvl="1">
             <para>
+              <codify:insert after="(6)" num-value="(7)"/>
               <num>(7)</num>
               <text>Oversee efforts to improve the quality of food purchased by covered agencies and to ensure food procured by covered agencies aligns with District requirements, standards, and goals regarding nutrition, the local economy, and environmental sustainability.</text>
             </para>
@@ -84,6 +100,7 @@
         <text>New subsections (c) and (d) are added to read as follows:</text>
         <include>
           <para>
+            <codify:insert after="(b)" num-value="(c)"/>
             <num>(c)</num>
             <text>To achieve the objectives set forth under subsection (b)(7) of this section, the Office shall:</text>
             <para>
@@ -116,6 +133,7 @@
             </para>
           </para>
           <para>
+            <codify:insert after="(c)" num-value="(d)"/>
             <num>(d)</num>
             <text>All covered agencies and the Office of Contracting and Procurement shall provide all data regarding food procurement to the Office that are necessary for the Office to fulfill its functions under subsection (c) of this section.</text>
           </para>
