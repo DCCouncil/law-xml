@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<document xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" id="D.C. Act 26-509">
+<document xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" id="D.C. Act 26-509" codify:doc="D.C. Code">
   <num type="bill">26-890</num>
   <num type="act">26-509</num>
   <heading type="short">Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026</heading>
@@ -23,19 +23,24 @@
     <prefix>TITLE</prefix>
     <num>I</num>
     <heading>PUBLIC SERVICE COMMISSION REFORMS.</heading>
-    <section>
+    <section codify:path="§34-801">
       <num>101</num>
       <text>Paragraph (97)(a) of section 8 of An Act Making appropriations to provide for the expenses of the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and for other purposes, approved March 4, 1913 (37 Stat. 995; D.C. Official Code § 34-801), is amended as follows:</text>
-      <para>
+      <para codify:path="(a)">
         <num>(a)</num>
         <text>Subparagraph (1) is amended by striking the phrase "No person shall be eligible to the office of commissioner of the Public Service Commission of the District of Columbia who has not been a bona fide resident of the District of Columbia for a period of at least 3 years next preceding his appointment or who has voted or claimed residence elsewhere during such period." and insert the phrase "A person confirmed to the office of commissioner of the Public Service Commission of the District of Columbia shall become a resident of the District within 180 days after the effective date of the individual's confirmation and shall remain a resident of the District for the duration of the term. An appointee's failure to become a District resident or to maintain District residency shall result in the forfeiture of the position to which the person has been appointed." in its place.</text>
+        <codify:find-replace count="1">
+          <find>No person shall be eligible to the office of commissioner of the Public Service Commission of the District of Columbia who has not been a bona fide resident of the District of Columbia for a period of at least 3 years next preceding his appointment or who has voted or claimed residence elsewhere during such period.</find>
+          <replace>A person confirmed to the office of commissioner of the Public Service Commission of the District of Columbia shall become a resident of the District within 180 days after the effective date of the individual's confirmation and shall remain a resident of the District for the duration of the term. An appointee's failure to become a District resident or to maintain District residency shall result in the forfeiture of the position to which the person has been appointed.</replace>
+        </codify:find-replace>
       </para>
       <para>
         <num>(b)</num>
         <text>A new subparagraph (4) is added to read as follows:</text>
         <include lvl="1">
           <para>
-            <num>(4)</num>
+            <codify:insert after="(c)" num-value="(d)"/>
+            <num codify:value="(d)">(4)</num>
             <para>
               <num>(A)</num>
               <text>The Commission shall include:</text>
@@ -50,7 +55,7 @@
             </para>
             <para>
               <num>(B)</num>
-              <text>Within 90 days after the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890), the Mayor shall:</text>
+              <text>Within 90 days after <span codify:value="December 23, 2026">the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890)</span>, the Mayor shall:</text>
               <para>
                 <num>(i)</num>
                 <text>First nominate a person to serve as the member with experience in electric grid modernization, renewable energy, and environmental policy; and</text>
@@ -64,25 +69,39 @@
         </include>
         <aftertext>.</aftertext>
       </para>
+      <codify:emergency doc="D.C. Code" path="§34-801"/>
+      <codify:insert doc="D.C. Code" path="§34-801" before="heading" history="false" display-template="">
+        <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-801(Perm)">Permanent Version</cite>.*
+      </text>
+      </codify:insert>
     </section>
   </container>
+  <codify:insert doc="D.C. Code" path="8" after="17N-i" history="false">
+    <container>
+      <prefix>Chapter</prefix>
+      <num>17N-ii</num>
+      <heading>Clean Energy Streamlining.</heading>
+    </container>
+  </codify:insert>
   <container>
     <prefix>TITLE</prefix>
     <num>II</num>
     <heading>CLEAN ENERGY STREAMLINING.</heading>
     <section>
-      <num>201</num>
+      <codify:insert path="8|17N-ii" num-value="8-1774.71"/>
+      <num codify:value="8-1774.71">201</num>
       <heading proof="needed">Definitions.</heading>
       <para>
         <num undesignated="true">(a)</num>
-        <text>For the purposes of this title, the term:</text>
+        <text>For the purposes of <code-cite doc="D.C. Code" path="8|17N-ii">this title</code-cite>, the term:</text>
         <para>
           <num>(1)</num>
           <text>"DOEE" means the Department of Energy and the Environment.</text>
         </para>
         <para>
           <num>(2)</num>
-          <text>"Electric Company" shall have the same meaning as provided in paragraph 1 of section 8 of An Act Making appropriations to provide for the expenses of the government of the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and for other purposes, approved March 4, 1913 (37 Stat. 976; D.C. Official Code § 34-207).</text>
+          <text>"Electric Company" shall have the same meaning as provided in <code-cite doc="D.C. Code" path="§34-207">paragraph 1 of section 8 of An Act Making appropriations to provide for the expenses of the government of the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and for other purposes, approved March 4, 1913 (37 Stat. 976; D.C. Official Code § 34-207)</code-cite>.</text>
         </para>
         <para>
           <num>(3)</num>
@@ -115,7 +134,8 @@
       </para>
     </section>
     <section>
-      <num>202</num>
+      <codify:insert path="8|17N-ii" after="§8-1774.71" num-value="8-1774.72"/>
+      <num codify:value="8-1774.72">202</num>
       <heading proof="needed">Portable solar allowed.</heading>
       <para>
         <num>(a)</num>
@@ -147,7 +167,7 @@
       </para>
       <para>
         <num>(d)</num>
-        <text>DOEE shall consult with interested stakeholders to gather input and develop recommendations regarding the safety standards and requirements applicable to portable distributed generation devices to ensure safe operation. DOEE shall issue its recommendations within 8 months after the applicability date of this title and publicize results to guide consumer behavior and safety practices.</text>
+        <text>DOEE shall consult with interested stakeholders to gather input and develop recommendations regarding the safety standards and requirements applicable to portable distributed generation devices to ensure safe operation. DOEE shall issue its recommendations within 8 months after the applicability date of <code-cite doc="D.C. Code" path="8|17N-ii">this title</code-cite> and publicize results to guide consumer behavior and safety practices.</text>
       </para>
       <para>
         <num>(e)</num>
@@ -166,44 +186,63 @@
     <section>
       <num>301</num>
       <text>The Retail Electric Competition and Consumer Protection Act of 1999, effective May 9, 2000 (D.C. Law 13-107; D.C. Official Code § 34-1501 <em>et seq</em>.), is amended as follows:</text>
-      <para>
+      <para codify:path="§34-1501">
         <num>(a)</num>
         <text>Section 101 (D.C. Official Code § 34-1501) is amended as follows:</text>
-        <para>
+        <para codify:path="(15A)">
           <num>(1)</num>
           <text>Paragraph (15A) is amended to read as follows:</text>
           <include lvl="1">
             <para>
+              <codify:replace/>
               <num>(15A)</num>
               <text>"Department" means the Department of Energy and Environment.</text>
             </para>
           </include>
           <aftertext>.</aftertext>
         </para>
-        <para>
+        <para codify:path="(15B)">
           <num>(2)</num>
           <text>Paragraph (15B) is amended to read as follows:</text>
           <include lvl="1">
             <para>
+              <codify:replace/>
               <num>(15B)</num>
               <text>"Director" means the Director of the Department or the Director's designee.</text>
             </para>
           </include>
           <aftertext>.</aftertext>
         </para>
+        <codify:emergency doc="D.C. Code" path="§34-1501"/>
+        <codify:insert doc="D.C. Code" path="§34-1501" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1501(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
-      <para>
+      <para codify:path="§34-1504|(c)|(1)|(D)">
         <num>(b)</num>
         <text>Section 104(c)(1)(D) (D.C. Official Code § 34-1504(c)(1)(D)) is amended by striking the phrase "in section 107" and inserting the phrase "in sections 107 and 107a" in its place.</text>
+        <codify:find-replace count="1">
+          <find>in <cite path="§34-1507">§ 34-1507</cite></find>
+          <replace>in <span codify:value="§§">sections</span> <code-cite doc="D.C. Code" path="§34-1507" codify:value="34-1507">107</code-cite> and <cite doc="D.C. Code" path="§34-1507.01" codify:value="34-1507.01">107a</cite></replace>
+        </codify:find-replace>
+        <codify:emergency doc="D.C. Code" path="§34-1504"/>
+        <codify:insert doc="D.C. Code" path="§34-1504" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1504(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
-      <para>
+      <para codify:path="§34-1507">
         <num>(c)</num>
         <text>Section 107 (D.C. Official Code § 34-1507) is amended as follows:</text>
-        <para>
+        <para codify:path="(a)|(2)">
           <num>(1)</num>
           <text>Subsection (a)(2) is amended to read as follows:</text>
           <include lvl="1">
             <para>
+              <codify:replace/>
               <num>(2)</num>
               <text>This restriction shall not apply to lawful disclosures:</text>
               <para>
@@ -216,17 +255,18 @@
               </para>
               <para>
                 <num>(C)</num>
-                <text>To comply with the reporting requirements of this act.</text>
+                <text>To comply with the reporting requirements of <code-cite doc="D.C. Code" path="34|15">this act</code-cite>.</text>
               </para>
             </para>
           </include>
           <aftertext>.</aftertext>
         </para>
-        <para>
+        <para codify:path="(b)|(2)">
           <num>(2)</num>
           <text>Subsection (b)(2) is amended to read as follows:</text>
           <include lvl="1">
             <para>
+              <codify:replace/>
               <num>(2)</num>
               <text>This restriction shall not apply to lawful disclosures for:</text>
               <para>
@@ -235,18 +275,25 @@
               </para>
               <para>
                 <num>(B)</num>
-                <text>Information disclosed in compliance with the reporting requirements of this act.</text>
+                <text>Information disclosed in compliance with the reporting requirements of <code-cite doc="D.C. Code" path="34|15">this act</code-cite>.</text>
               </para>
             </para>
           </include>
           <aftertext>.</aftertext>
         </para>
+        <codify:emergency doc="D.C. Code" path="§34-1507"/>
+        <codify:insert doc="D.C. Code" path="§34-1507" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1507(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
       <para>
         <num>(d)</num>
         <text>A new section 107a is added to read as follows:</text>
         <include>
           <section>
+            <codify:insert path="34|15" after="§34-1507" num-value="34-1507.01" history-prefix="as added"/>
             <num>107a</num>
             <heading proof="needed">Consumer protections.</heading>
             <para>
@@ -261,7 +308,7 @@
               </para>
               <para>
                 <num>(3)</num>
-                <text>A market participant shall ensure that its agents, contractors, marketers, or brokers comply with all legal, statutory, and regulatory requirements that govern the supply and sale of electricity in the District, including the consumer protections described in this section, section 107, and within the District of Columbia Municipal Regulations. A market participant shall be liable for any violation of these requirements committed by its agents, contractors, marketers, or brokers.</text>
+                <text>A market participant shall ensure that its agents, contractors, marketers, or brokers comply with all legal, statutory, and regulatory requirements that govern the supply and sale of electricity in the District, including the consumer protections described in this section, <code-cite doc="D.C. Code" path="§34-1507">section 107</code-cite>, and within the District of Columbia Municipal Regulations. A market participant shall be liable for any violation of these requirements committed by its agents, contractors, marketers, or brokers.</text>
               </para>
             </para>
             <para>
@@ -275,11 +322,11 @@
                 <text>The Commission may establish a price cap for specific market participants that exceeds 115% of the price of the standard offer service if:</text>
                 <para>
                   <num>(A)</num>
-                  <text>The electricity supply is sourced from a tier one renewable source or tier 2 renewable source, as those terms are defined in section 3 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1431); and</text>
+                  <text>The electricity supply is sourced from a tier one renewable source or tier 2 renewable source, as those terms are defined in <code-cite doc="D.C. Code" path="§34-1431">section 3 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1431)</code-cite>; and</text>
                 </para>
                 <para>
                   <num>(B)</num>
-                  <text>The market participant demonstrates procurement of renewable energy or renewable energy credits, as described in section 5 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1433), in excess of the amount required by the renewable energy portfolio standard established pursuant to section 4 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1432).</text>
+                  <text>The market participant demonstrates procurement of renewable energy or renewable energy credits, as described in <code-cite doc="D.C. Code" path="§34-1433">section 5 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1433)</code-cite>, in excess of the amount required by the renewable energy portfolio standard established pursuant to <code-cite doc="D.C. Code" path="§34-1432">section 4 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1432)</code-cite>.</text>
                 </para>
               </para>
               <para>
@@ -432,7 +479,7 @@
               </para>
               <para>
                 <num>(2)</num>
-                <text>A municipal aggregation program under section 115;</text>
+                <text>A municipal aggregation program under <code-cite doc="D.C. Code" path="§34-1515">section 115</code-cite>;</text>
               </para>
               <para>
                 <num>(3)</num>
@@ -445,8 +492,15 @@
             </para>
             <para>
               <num>(g)</num>
-              <text>The Commission shall issue rules or orders to implement this section within 270 days after the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890).</text>
+              <text>The Commission shall issue rules or orders to implement this section within 270 days after <span codify:value="December 23, 2026">the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890)</span>.</text>
             </para>
+            <annotation doc="D.C. Law 13-107" type="History" path="§107a">May 9, 2000, D.C. Law 13-107, § 107a</annotation>
+            <codify:emergency-new-sec doc="D.C. Code" path="§34-1507.01" interim-path="§34-1507" perm-eff="2026-12-23"/>
+            <codify:insert doc="D.C. Code" path="§34-1507.01" before="heading" history="false" display-template="">
+              <text>
+      *NOTE: This section was created by emergency legislation that will expire on March 23, 2027.*
+      </text>
+            </codify:insert>
           </section>
         </include>
         <aftertext>.</aftertext>
@@ -455,29 +509,48 @@
     <section>
       <num>302</num>
       <text>The Retail Natural Gas Supplier Licensing and Consumer Protection Act of 2004, effective March 16, 2005 (D.C. Law 15-227; D.C. Official Code § 34-1671.01 <em>et seq</em>.), is amended as follows:</text>
-      <para>
+      <para codify:path="§34-1671.03|(a)|(7)">
         <num>(a)</num>
         <text>Section 4(a)(7) (D.C. Official Code § 34-1671.03(a)(7)) is amended by striking the phrase "terms, except as to price, for" and inserting the phrase "terms for" in its place.</text>
+        <codify:find-replace count="1">
+          <find>terms, except as to price, for</find>
+          <replace>terms for</replace>
+        </codify:find-replace>
+        <codify:emergency doc="D.C. Code" path="§34-1671.03"/>
+        <codify:insert doc="D.C. Code" path="§34-1671.03" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1671.03(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
-      <para>
+      <para codify:path="§34-1671.08">
         <num>(b)</num>
         <text>Section 9 (D.C. Official Code § 34-1671.08) is amended as follows:</text>
-        <para>
+        <para codify:path="(b)|(1)">
           <num>(1)</num>
           <text>Subsection (b)(1) is amended as follows:</text>
-          <para>
+          <para codify:path="(A)">
             <num>(A)</num>
             <text>Subparagraph (A) is amended by striking the phrase "; and" and inserting a semicolon in its place.</text>
+            <codify:find-replace count="1">
+              <find>; and</find>
+              <replace>;</replace>
+            </codify:find-replace>
           </para>
-          <para>
+          <para codify:path="(B)">
             <num>(B)</num>
             <text>Subparagraph (B) is amended by striking the phrase "a contract without penalty." and inserting the phrase "a contract; and" in its place.</text>
+            <codify:find-replace count="1">
+              <find>a contract without penalty.</find>
+              <replace>a contract; and</replace>
+            </codify:find-replace>
           </para>
           <para>
             <num>(C)</num>
             <text>A new subparagraph (C) is added to read as follows:</text>
             <include lvl="2">
               <para>
+                <codify:insert after="(B)" num-value="(C)"/>
                 <num>(C)</num>
                 <text>Permit residential customers to terminate service at any time without incurring a fee or penalty for early termination of service.</text>
               </para>
@@ -485,28 +558,47 @@
             <aftertext>.</aftertext>
           </para>
         </para>
-        <para>
+        <para codify:path="(c)">
           <num>(2)</num>
           <text>Subsection (c) is amended by striking the period and inserting the phrase "; provided, that a licensed retail natural gas supplier shall not charge a fee or penalty for early termination of service." in its place.</text>
+          <codify:find-replace count="1">
+            <find>.</find>
+            <replace>; provided, that a licensed retail natural gas supplier shall not charge a fee or penalty for early termination of service.</replace>
+          </codify:find-replace>
         </para>
-        <para>
+        <para codify:path="(e)">
           <num>(3)</num>
           <text>Subsection (e) is amended as follows:</text>
-          <para>
+          <para codify:path="(4)">
             <num>(A)</num>
             <text>Paragraph (4) is amended by striking the phrase "without penalty; and" and inserting the phrase "; and" in its place.</text>
+            <codify:find-replace count="1">
+              <find> without penalty; and</find>
+              <replace>; and</replace>
+            </codify:find-replace>
           </para>
-          <para>
+          <para codify:path="(5)">
             <num>(B)</num>
             <text>Paragraph (5) is amended by striking the phrase "and any penalty for" and inserting the word "for" in its place.</text>
+            <codify:find-replace count="1">
+              <find>and any penalty for</find>
+              <replace>for</replace>
+            </codify:find-replace>
           </para>
         </para>
+        <codify:emergency doc="D.C. Code" path="§34-1671.08"/>
+        <codify:insert doc="D.C. Code" path="§34-1671.08" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1671.08(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
       <para>
         <num>(c)</num>
         <text>A new section 9a is added to read as follows:</text>
         <include>
           <section>
+            <codify:insert path="34|16C" after="§34-1671.08" num-value="34-1671.08a" history-prefix="as added"/>
             <num>9a</num>
             <heading proof="needed">Enhanced consumer protections in the residential retail market for natural gas.</heading>
             <para>
@@ -521,7 +613,7 @@
               </para>
               <para>
                 <num>(3)</num>
-                <text>A natural gas supplier shall be responsible for ensuring that its agents, contractors, marketers, or brokers comply with all legal requirements that apply to the supply and sale of natural gas in the District, including the consumer protections in this section and section 9, and associated regulations. A natural gas supplier shall be liable for any violation of these legal requirements committed by its agents, contractors, marketers, or brokers.</text>
+                <text>A natural gas supplier shall be responsible for ensuring that its agents, contractors, marketers, or brokers comply with all legal requirements that apply to the supply and sale of natural gas in the District, including the consumer protections in this section and <code-cite doc="D.C. Code" path="§34-1671.08">section 9</code-cite>, and associated regulations. A natural gas supplier shall be liable for any violation of these legal requirements committed by its agents, contractors, marketers, or brokers.</text>
               </para>
             </para>
             <para>
@@ -678,15 +770,32 @@
             </para>
             <para>
               <num>(h)</num>
-              <text>The Commission shall issue rules or orders to implement this section within 270 days after the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890).</text>
+              <text>The Commission shall issue rules or orders to implement this section within 270 days after <span codify:value="December 23, 2027">the effective date of the Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on emergency basis on December 1, 2026 (Enrolled version of Bill 26-890)</span>.</text>
             </para>
+            <annotation doc="D.C. Law 15-227" type="History" path="§9a">Mar. 16, 2005, D.C. Law 15-227, § 9a</annotation>
+            <codify:emergency-new-sec doc="D.C. Code" path="§34-1671.08a" interim-path="§34-1671.08" perm-eff="2026-12-23"/>
+            <codify:insert doc="D.C. Code" path="§34-1671.08a" before="heading" history="false" display-template="">
+              <text>
+      *NOTE: This section was created by emergency legislation that will expire on March 23, 2027.*
+      </text>
+            </codify:insert>
           </section>
         </include>
         <aftertext>.</aftertext>
       </para>
-      <para>
+      <para codify:path="§34-1671.11|(a)|(1)|(D)">
         <num>(d)</num>
         <text>Section 12(a)(1)(D) (D.C. Official Code § 34-1671.11(a)(1)(D)) is amended by striking the phrase "purposes or" and inserting the phrase "purposes, for the reporting requirements in this act, or" in its place.</text>
+        <codify:find-replace count="1">
+          <find>purposes or</find>
+          <replace>purposes, for the reporting requirements in <code-cite doc="D.C. Code" path="34|16C">this act</code-cite>, or</replace>
+        </codify:find-replace>
+        <codify:emergency doc="D.C. Code" path="§34-1671.11"/>
+        <codify:insert doc="D.C. Code" path="§34-1671.11" before="heading" history="false" display-template="">
+          <text>
+      *NOTE: This section includes amendments by emergency legislation that will expire on March 23, 2027. To view the text of this section after the expiration of all emergency and temporary legislation, click this link: <cite doc="D.C. Code" path="§34-1671.11(Perm)">Permanent Version</cite>.*
+      </text>
+        </codify:insert>
       </para>
     </section>
   </container>
