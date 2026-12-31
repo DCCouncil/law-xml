@@ -1,0 +1,593 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" id="D.C. Law 26-208">
+  <num type="law">26-208</num>
+  <num type="act">26-451</num>
+  <num type="bill">26-427</num>
+  <heading type="short">Cybersecurity and Accountability Amendment Act of 2026</heading>
+  <heading type="long">To require insurance licensees establish standards for data security, investigating cybersecurity events, and notifying the Commissioner of the Department of Insurance, Securities, and Banking of cybersecurity events; and to amend the Freedom of Information Act of 1976 to make a conforming change.</heading>
+  <meta>
+    <introduced>2025-10-08</introduced>
+    <effective>2026-12-23</effective>
+    <citations>
+      <citation type="law" url="https://lims.dccouncil.gov/downloads/LIMS/60494/Signed_Act/B26-0427-Signed_Act.pdf?Id=249240">D.C. Law 26-208</citation>
+      <citation type="register">73 DCR 14028</citation>
+    </citations>
+    <history url="https://lims.dccouncil.gov/Legislation/B26-0427">
+      <vote date="2026-07-14" reading="First"/>
+      <vote date="2026-10-06" reading="Amendment"/>
+      <vote date="2026-10-06" reading="Final"/>
+      <enacted>2026-10-29</enacted>
+      <summary>BILL SUMMARY - As introduced, Bill 26-427 would establish standards for data security and standards for investigating and notifying the Commissioner of the Department of Insurance, Securities and Banking of cybersecurity events affecting insurance licensees.</summary>
+      <committee>Business and Economic Development</committee>
+    </history>
+  </meta>
+  <text>BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this act may be cited as the "Cybersecurity and Accountability Amendment Act of 2026".</text>
+  <container>
+    <prefix>TITLE</prefix>
+    <num>I</num>
+    <heading>CYBERSECURITY AND ACCOUNTABILITY REQUIREMENTS.</heading>
+    <section>
+      <num>101</num>
+      <heading proof="needed">Short title.</heading>
+      <text>This title may be known as the "Cybersecurity and Accountability Act of 2026".</text>
+    </section>
+    <section>
+      <num>102</num>
+      <heading proof="needed">Definitions.</heading>
+      <para>
+        <num undesignated="true">(a)</num>
+        <text>For the purposes of this title, the term:</text>
+        <para>
+          <num>(1)</num>
+          <text>"Authorized individual" means an individual known to, and screened by, the licensee, and to whom the licensee has determined access to the nonpublic information held</text>
+          <text>by the licensee and its information systems is necessary and appropriate.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>"Commissioner" means the Commissioner of the Department of Insurance, Securities, and Banking.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>"Consumer" means a person, including an applicant, policyholder, insured, beneficiary, claimant, or certificate holder who is a resident of the District and whose nonpublic information is in a licensee's possession, custody, or control.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>"Cybersecurity event" means an event resulting in unauthorized access to, or disruption or misuse of, an information system or nonpublic information stored on the information system, but does not include:</text>
+          <para>
+            <num>(A)</num>
+            <text>The unauthorized acquisition of encrypted nonpublic information if the encryption, process, or key is not also acquired, released, or used without authorization; or</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>An event where the licensee has determined that the nonpublic information accessed by an unauthorized person has not been used or released and has been returned or destroyed.</text>
+          </para>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>"Department" means the Department of Insurance, Securities, and Banking.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>"Encrypted" means the transformation of data into a form which results in a low probability of assigning meaning to the data without the use of a protective process or key.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>"Information security program" means the administrative, technical, and physical safeguards that a licensee uses to access, collect, distribute, process, protect, store, use, transmit, dispose of, or otherwise handle nonpublic information.</text>
+        </para>
+        <para>
+          <num>(8)</num>
+          <text>"Information system" means a discrete set of electronic information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of electronic information, including any specialized system, such as an industrial or process controls system, telephone switching and private branch exchange system, or environmental control system.</text>
+        </para>
+        <para>
+          <num>(9)</num>
+          <text>"Licensee" means a person licensed, authorized to operate, or registered, or required to be licensed, authorized, or registered by the Department, as an insurance producer or insurer, as those terms are defined in section 2(6) and (7) of the Producer Licensing Act of 2002, effective March 27, 2003 (D.C. Law 14-264; D.C. Official Code § 31-1131.02(6) and (7)); except, that the term "licensee" shall not include a purchasing or a risk retention group chartered and licensed in a jurisdiction other than the District or a person acting as an assuming insurer that is domiciled in another state or jurisdiction.</text>
+        </para>
+        <para>
+          <num>(10)</num>
+          <text>"Multi-factor authentication" means authentication through verification of at least 2 of the following types of authentication factors:</text>
+          <para>
+            <num>(A)</num>
+            <text>Knowledge factors, such as a password;</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>Possession factors, such as a token or text message on a mobile phone; or</text>
+          </para>
+          <para>
+            <num>(C)</num>
+            <text>Inherence factors, such as a biometric characteristic.</text>
+          </para>
+        </para>
+        <para>
+          <num>(11)</num>
+          <text>"Nonpublic information" means information that is not publicly available information and is:</text>
+          <para>
+            <num>(A)</num>
+            <text>Business-related information of a licensee, the tampering with, or unauthorized disclosure, access, or use of which, would cause a material adverse impact to the business, operations, or security of the licensee;</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>Any information concerning a consumer that, because of name, number, personal mark, or other identifier, can be used to identify the consumer, in combination with at least one of the following data elements:</text>
+            <para>
+              <num>(i)</num>
+              <text>Social Security number;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Driver's license number or non-driver identification card number;</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>Bank account number or credit or debit card number;</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>Any security code, access code, or password that would permit access to a consumer's financial account; or</text>
+            </para>
+            <para>
+              <num>(v)</num>
+              <text>Biometric records; or</text>
+            </para>
+          </para>
+          <para>
+            <num>(C)</num>
+            <text>Any information or data, except age or gender, in any form or medium created by, or derived from, a health care provider or a consumer and that relates to the:</text>
+            <para>
+              <num>(i)</num>
+              <text>Past, present, or future physical, mental, or behavioral health or condition of a consumer or a member of the consumer's family;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Provision of health care to a consumer; or</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>Payment for the provision of health care to a consumer.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(12)</num>
+          <para>
+            <num>(A)</num>
+            <text>"Publicly available information" means any information that a licensee has a reasonable basis to believe is lawfully made available to the general public from:</text>
+            <para>
+              <num>(i)</num>
+              <text>Federal, state, or local government records;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Widely distributed media; or</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>Disclosures to the general public that are required to be made by federal, state, or local law.</text>
+            </para>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>For purposes of this paragraph, a licensee has a reasonable basis to believe that information is lawfully made available to the general public if the licensee has taken steps to determine:</text>
+            <para>
+              <num>(i)</num>
+              <text>That the information is of the type that is available to the general public; and</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Whether a consumer can direct that the information not be made available to the general public and, if so, that the consumer has chosen not to do so.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(13)</num>
+          <text>"Risk assessment" means the assessment that a licensee is required to conduct under section 103(b).</text>
+        </para>
+        <para>
+          <num>(14)</num>
+          <text>"Third-Party service provider" means a person that is not a licensee and that contracts with a licensee to maintain, process, or store nonpublic information, or otherwise is permitted access to nonpublic information through its provision of services to the licensee.</text>
+        </para>
+      </para>
+    </section>
+    <section>
+      <num>103</num>
+      <heading proof="needed">Information security program.</heading>
+      <para>
+        <num>(a)</num>
+        <text>Each licensee shall develop, implement, and maintain a comprehensive written information security program based on the licensee's risk assessment, which shall include administrative, technical, and physical safeguards for the protection of nonpublic information and the licensee's information system. The information security program shall:</text>
+        <para>
+          <num>(1)</num>
+          <text>Be designed to protect the security and confidentiality of nonpublic information and the security of the information system;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Be designed to protect against any threats or hazards to the security or integrity of nonpublic information and the information system;</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Be designed to protect against unauthorized access to, or use of, nonpublic information, and minimize the likelihood of harm to any consumer; and</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Define and periodically reevaluate a schedule for the retention of nonpublic information and a mechanism for its destruction when no longer needed.</text>
+        </para>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>The licensee shall conduct a risk assessment as part of its obligations to establish an information security system, which shall:</text>
+        <para>
+          <num>(1)</num>
+          <text>Designate one or more employees, an affiliate, or an outside vendor designated to act on behalf of the licensee who is responsible for the licensee's information security program;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Identify reasonably foreseeable internal or external threats that could result in unauthorized access, transmission, disclosure, misuse, alteration, or destruction of nonpublic information, including the security of information systems and nonpublic information that are accessible to, or held by, third-party service providers;</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Assess the likelihood and potential damage of these threats, taking into consideration the sensitivity of the nonpublic information;</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Assess the sufficiency of policies, procedures, information systems, and other safeguards in place to manage these threats, including consideration of threats in each relevant area of the licensee's operations, including:</text>
+          <para>
+            <num>(A)</num>
+            <text>Employee training and management;</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>Information systems, including network and software design, information classification, governance, processing, storage, transmission, and disposal; and</text>
+          </para>
+          <para>
+            <num>(C)</num>
+            <text>Detecting, preventing, and responding to attacks, intrusions, or other systems failures; and</text>
+          </para>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Implement information safeguards to manage the threats identified under paragraph (2) of this subsection in an operative continuous assessment and, on an annual basis, assess the effectiveness of the safeguards' key controls, systems, and procedures.</text>
+        </para>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>Based on its risk assessment, the licensee's information security system shall:</text>
+        <para>
+          <num>(1)</num>
+          <text>Be designed to mitigate the identified risks, commensurate with the size and complexity of the licensee's activities, including its use of third-party service providers and the sensitivity of the nonpublic information and certain public information, including personally identifiable information, used by the licensee or in the licensee's possession, custody, or control;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Assess the appropriateness of the following security and implement such security measures:</text>
+          <para>
+            <num>(A)</num>
+            <text>Place access controls on information systems, including controls to authenticate and permit access only by authorized individuals;</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>Identify and manage the data, personnel, devices, systems, and facilities that enable the licensee to achieve business purposes in accordance with their relative importance to business objectives and the licensee's risk assessment;</text>
+          </para>
+          <para>
+            <num>(C)</num>
+            <text>Restrict access at physical locations containing nonpublic information only to authorized individuals;</text>
+          </para>
+          <para>
+            <num>(D)</num>
+            <text>Protect by encryption or other appropriate means all nonpublic information while being transmitted over an external network and all nonpublic information stored on a laptop computer or other portable computing or storage device or media;</text>
+          </para>
+          <para>
+            <num>(E)</num>
+            <text>Adopt secure development practices for in-house developed applications utilized by the licensee and procedures for evaluating, assessing, or testing the security of externally developed applications utilized by the licensee;</text>
+          </para>
+          <para>
+            <num>(F)</num>
+            <text>Modify the information system in accordance with the licensee's information security program;</text>
+          </para>
+          <para>
+            <num>(G)</num>
+            <text>Utilize effective controls, which may include multi-factor authentication procedures, for any individual accessing nonpublic information;</text>
+          </para>
+          <para>
+            <num>(H)</num>
+            <text>Regularly test and monitor systems and procedures to detect actual and attempted attacks on, or intrusion into, information systems;</text>
+          </para>
+          <para>
+            <num>(I)</num>
+            <text>Include audit trails within the information security program designed to detect and respond to cybersecurity events and to reconstruct material financial transactions sufficient to support normal operations and obligations of the licensee;</text>
+          </para>
+          <para>
+            <num>(J)</num>
+            <text>Implement measures to protect against destruction, loss, or damage of nonpublic information due to environmental hazards, such as fire and water damage or other catastrophes or technological failures; and</text>
+          </para>
+          <para>
+            <num>(K)</num>
+            <text>Develop, implement, and maintain procedures for the secure disposal of nonpublic information in any format;</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Include cybersecurity risks in the licensee's enterprise risk management process;</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Stay informed on emerging threats or vulnerabilities and utilize reasonable security measures when sharing information relative to the character of the sharing and the type of information shared; and</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Provide personnel with cybersecurity awareness training that is updated as necessary to reflect risks identified by the licensee in the risk assessment.</text>
+        </para>
+      </para>
+      <para>
+        <num>(d)</num>
+        <text>Notwithstanding subsection (c)(2) of this section, the Commissioner may issue additional security measures through rulemaking.</text>
+      </para>
+      <para>
+        <num>(e)</num>
+        <para>
+          <num>(1)</num>
+          <text>Beginning on February 15 of the year after the effective date of this title, and annually thereafter, each licensee shall submit a written statement to the Commissioner confirming that the insurer is in compliance with the requirements of this section.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Each licensee shall maintain for examination by the Department all records, schedules, and data supporting its annual written statement for a period of 5 years. To the extent the licensee has identified areas, systems, or processes that require material improvement, updating, or redesign, it shall document the identification and the remedial efforts planned and underway to address those areas, systems, or processes, which shall be available for inspection by the Commissioner.</text>
+        </para>
+      </para>
+    </section>
+    <section>
+      <num>104</num>
+      <heading proof="needed">Investigation and notification of a cybersecurity event.</heading>
+      <para>
+        <num>(a)</num>
+        <text>If the licensee learns that a cybersecurity event has or may have occurred in its information system or a system maintained by a third-party service provider, the licensee, an outside vendor or service provider designated to act on behalf of the licensee, or the third-party service provider shall conduct a prompt investigation, which shall at a minimum and to the extent possible:</text>
+        <para>
+          <num>(1)</num>
+          <text>Determine whether a cybersecurity event has occurred;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Assess the nature and scope of the cybersecurity event;</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Identify any nonpublic information that may have been involved in the cybersecurity event; and</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Perform or oversee reasonable measures to restore the security of the information system compromised in the cybersecurity event to prevent further unauthorized acquisition, release, or use of nonpublic information in the licensee's possession, custody, or control.</text>
+        </para>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>The licensee shall maintain records concerning each cybersecurity event for a period of at least 5 years from the date of cybersecurity event and shall produce those records to the Commissioner upon request.</text>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>A licensee shall notify the Commissioner of a cybersecurity event no later than 3 business days after a determination that a cybersecurity event has occurred, if:</text>
+        <para>
+          <num>(1)</num>
+          <text>The District is the licensee's jurisdiction of domicile in the case of an insurer or the District is the licensee's home jurisdiction in the case of an insurance producer, as those terms are defined in section 2(7) and (6) of the Producer Licensing Act of 2002, effective March 27, 2003 (D.C. Law 14-264; D.C. Official Code § 31-1131.02(7) and (6)); or</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The licensee reasonably believes that the nonpublic information involves 250 or more consumers residing in the District and the cybersecurity event:</text>
+          <para>
+            <num>(A)</num>
+            <text>Requires notice to a government body, self-regulatory agency, or any other supervisory body pursuant to any state or federal law; or</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>Has a reasonable likelihood of materially harming:</text>
+            <para>
+              <num>(i)</num>
+              <text>A consumer residing in the District; or</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Any material part of the normal operations of the licensee.</text>
+            </para>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(d)</num>
+        <text>Notwithstanding subsection (c) of this section, if the cybersecurity event occurs in a system maintained by a third-party service provider, the licensee shall notify the Commissioner no later than 3 days after the third-party service provider notifies the licensee of the cybersecurity event or the licensee has actual knowledge of the cybersecurity event, whichever is earlier;</text>
+      </para>
+      <para>
+        <num>(e)</num>
+        <para>
+          <num>(1)</num>
+          <para>
+            <num>(A)</num>
+            <text>In the case of a cybersecurity event involving nonpublic information that is used by or is in the possession, custody, or control of a licensee that is acting as an assuming insurer and that does not have a direct contractual relationship with the affected consumers, the assuming insurer shall notify its affected ceding insurers and the insurance regulatory agency of its jurisdiction of domicile within 3 business days of determining that a cybersecurity event has occurred; and</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>The ceding insurers that have a direct contractual relationship with affected consumers shall fulfill the consumer notification requirements imposed by D.C. Official Code § 28-3852, and any other notification requirements relating to a cybersecurity event imposed under this section.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <para>
+            <num>(A)</num>
+            <text>In the case of a cybersecurity event involving nonpublic information that is in the possession, custody, or control of a third-party service provider of a licensee that is an assuming insurer, the assuming insurer shall notify its affected ceding insurers and the insurance regulatory agency of its jurisdiction of domicile within 3 business days of receiving notice from its third-party service provider that a cybersecurity event has occurred;</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>The ceding insurers that have a direct contractual relationship with affected consumers shall fulfill the consumer notification requirements imposed under D.C. Official Code § 28-3852, and any other notification requirements relating to a cybersecurity event imposed under this section.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(f)</num>
+        <text>In the case of a cybersecurity event involving nonpublic information that is in the possession, custody, or control of a licensee that is an insurer or its third-party service provider for which a consumer accesses the insurer's services through an independent insurance producer, the insurer shall notify the producers of record of all affected consumers as soon as practicable as directed by the Commissioner. The licensee is excused from the obligation to provide notice to individual consumers where the licensee does not have the current producer of record information for those consumers.</text>
+      </para>
+    </section>
+    <section>
+      <num>105</num>
+      <heading proof="needed">Powers of the Commissioner and penalties.</heading>
+      <para>
+        <num>(a)</num>
+        <text>The Commissioner shall have the power to examine and investigate the affairs of any licensee to determine whether the licensee has or is engaged in conduct in violation of this title, in accordance with the Law on Examinations Act of 1993, effective October 21, 1993 (D.C. Law 10-49; D.C. Official Code § 31-1401 <em>et seq</em>.).</text>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>An insurer found, without just cause as defined by the Commissioner by rule, to be in violation of this title, after notice and hearing conducted according to the rules for contested cases set forth in Chapter 38 of Title 26A of the District of Columbia Municipal Regulations (26-A DCMR § 3800 <em>et seq.</em>), shall pay a penalty in an amount not to exceed $1,000 per day; except, that the maximum penalty assessed shall be no more than $25,000.</text>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>The Commissioner may, through rulemaking, establish other penalties for violations of this title.</text>
+      </para>
+    </section>
+    <section>
+      <num>106</num>
+      <heading proof="needed">Confidentiality.</heading>
+      <para>
+        <num>(a)</num>
+        <para>
+          <num>(1)</num>
+          <text>Documents, materials, or other information in the control or possession of the Department that are furnished by a licensee, or agent acting on behalf of a licensee, pursuant to sections 103 and 104, or that are obtained by the Commissioner in an investigation or examination pursuant to section 105, shall not be subject to:</text>
+          <para>
+            <num>(A)</num>
+            <text>Disclosure under the Freedom of Information Act of 1976, effective March 25, 1977 (D.C. Law 1-96; D.C. Official Code § 2-531 <em>et seq</em>.); or</text>
+          </para>
+          <para>
+            <num>(B)</num>
+            <text>A subpoena or discovery request issued to the Commissioner.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Commissioner may use the documents, materials, or other information identified in paragraph (1) of this subsection in the furtherance of an action brought as part of the Commissioner's duties.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Nothing in this subsection shall create a statutory privilege in documents, materials, or other information furnished by a licensee, or an agent of a licensee, to the Commissioner during an investigation or examination in a civil action for damages against the licensee brought by a private party such that the documents would be deemed <em>per se </em>confidential, when such documents are sought directly from the licensee or an agent of the licensee.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Neither the Commissioner nor any person who receives documents, materials, or other information while acting under the authority of the Commissioner shall be permitted to testify in any private civil action concerning any confidential documents, materials, or information received pursuant to subsection (a) of this section.</text>
+        </para>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>The Commissioner may:</text>
+        <para>
+          <num>(1)</num>
+          <text>Share documents, materials, or other information, including the confidential and privileged documents, materials, or information subject to subsection (a) of this section with other state, federal, and international regulatory agencies, with the National Association of Insurance Commissioners ("NAIC"), its affiliates or subsidiaries, and with state, federal, and international law enforcement authorities; provided, that the recipient agrees in writing to maintain the confidentiality and privileged status of the document, material, or other information;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Receive documents, materials, or information, including otherwise confidential and privileged documents, materials, or information, from the NAIC, its affiliates or subsidiaries, and from regulatory and law enforcement officials of other foreign or domestic jurisdictions, and shall maintain as confidential or privileged any document, material, or information received with notice or the understanding that it is confidential or privileged under the laws of the jurisdiction that is the source of the document, material, or information;</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Share documents, materials, or other information subject to subsection (a) of this section, with a third-party consultant or vendor; provided, that the consultant agrees in writing to maintain the confidentiality and the privileged status of the document, material, or other information; and</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Enter into an agreement governing sharing and use of information consistent with this subsection.</text>
+        </para>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>No waiver of any applicable privilege or claim of confidentiality in the documents, materials, or information shall occur as a result of disclosure to the Commissioner under this section or as a result of sharing as authorized in subsection (c) of this section.</text>
+      </para>
+      <para>
+        <num codify:value="[d]">(e)</num>
+        <text>Nothing in this title shall be construed to prohibit the Commissioner from sharing final orders of adjudicated actions otherwise open to public inspection pursuant to the Freedom of Information Act of 1976, effective March 25, 1977 (D.C. Law 1-96; D.C. Official Code § 2-531 <em>et seq</em>.), to a database or other clearinghouse service maintained by the NAIC, its affiliates, or subsidiaries.</text>
+      </para>
+    </section>
+    <section>
+      <num>107</num>
+      <heading proof="needed">Exemptions.</heading>
+      <para>
+        <num>(a)</num>
+        <text>The following licensees shall be exempt from the requirements of section 103:</text>
+        <para>
+          <num>(1)</num>
+          <text>A licensee with fewer than 10 employees, including any independent contractors;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A licensee subject to the Health Insurance Portability and Accountability Act of 1996, approved August 21, 1996 (110 Stat. 1936; 42 U.S.C. § 1320d <em>et seq.</em>) ("HIPAA"), that has established and maintains an information security program pursuant to HIPAA and the rules, regulations, procedures, or guidelines established thereunder; provided, that the licensee submits a written statement to the Commissioner certifying its compliance with HIPAA;</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A licensee having less than $5 million in annual written premiums in each of the last 3 calendar years from its District of Columbia business operations;</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>A licensee having less than $10 million in year-end admitted assets, calculated in accordance with the National Association of Insurance Commissioners' statutory accounting principles, including admitted assets of all affiliates; and</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>An employee, agent, representative, or designee of a licensee, who is also a licensee, to the extent that the employee, agent, representative, or designee is covered by the information security program of the other licensee.</text>
+        </para>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>A licensee claiming an exemption under subsection (a) of this section shall file a request for an exemption in accordance with the rules prescribed by the Commissioner.</text>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>In the event that a licensee ceases to qualify for an exception, the licensee shall have 180 days to comply with the requirements of this title.</text>
+      </para>
+    </section>
+    <section>
+      <num>108</num>
+      <heading proof="needed">Rulemaking.</heading>
+      <para>
+        <num undesignated="true">(a)</num>
+        <text>The Commissioner, pursuant to Title I of the District of Columbia Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 <em>et seq.</em>), shall promulgate rules necessary to implement the provisions of this title, including establishing:</text>
+        <para>
+          <num>(1)</num>
+          <text>Standards and practices that shall be incorporated in a licensee's information security program, including risk assessments, the role of the licensee's board of directors, oversight of third-party service providers, and the requirement for written incident response plans; and</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Guidance addressing the form and contents of the information that shall be included in any initial, updated, or supplemental notification to the Commissioner concerning a cybersecurity event; provided, that a licensee shall provide the Commissioner with a copy of the notification of security breach sent to consumers as required by D.C. Official Code § 28-3852.</text>
+        </para>
+      </para>
+    </section>
+    <section>
+      <num>109</num>
+      <heading proof="needed">No private right of action.</heading>
+      <text>Nothing in this title shall be construed to create or imply a private cause of action or curtail an existing private cause of action under another law.</text>
+    </section>
+  </container>
+  <container>
+    <prefix>TITLE</prefix>
+    <num>II</num>
+    <heading>CONFORMING AMENDMENT; FISCAL IMPACT; EFFECTIVE DATE.</heading>
+    <section>
+      <num>201</num>
+      <text>Section 204(a) of the Freedom of Information Act of 1976, effective March 31, 1977 (D.C. Law 1-96; D.C. Official Code § 2-534(a)), is amended as follows:</text>
+      <para>
+        <num>(a)</num>
+        <text>Paragraph (23) is amended by striking the phrase "; and" and inserting a semicolon in its place.</text>
+      </para>
+      <para>
+        <num>(b)</num>
+        <text>Paragraph (24) is amended by striking the period and inserting the phrase "; and" in its place.</text>
+      </para>
+      <para>
+        <num>(c)</num>
+        <text>A new paragraph (25) is added to read as follows:</text>
+        <include lvl="1">
+          <para>
+            <num>(25)</num>
+            <text>Information exempt from disclosure under the Cybersecurity and Accountability Act of 2026, passed on 2nd reading on October 6, 2026 (Enrolled version of Bill 26-427).</text>
+          </para>
+        </include>
+        <aftertext>.</aftertext>
+      </para>
+    </section>
+    <section>
+      <num>202</num>
+      <heading proof="needed">Fiscal Impact Statement.</heading>
+      <text>The Council adopts the fiscal impact statement in the committee report as the fiscal impact statement required by section 4a of the General Legislative Procedures Act of 1975, approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).</text>
+    </section>
+    <section>
+      <num>203</num>
+      <heading proof="needed">Effective Date.</heading>
+      <text>This act shall take effect following approval by the Mayor (or in the event of veto by the Mayor, action by the Council to override the veto) and a 30-day period of congressional review as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 813; D.C. Code § 1-206.02(c)(1)).</text>
+    </section>
+  </container>
+</document>
